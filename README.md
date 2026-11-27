@@ -21,9 +21,11 @@
 
 <br/>
 
-### 🚀 Featured Projects
+## 🚀 Featured Projects
+
 * **[rest-api-benchmark](https://github.com/chudeshni/rest-api-benchmark)** — REST API on Python (FastAPI) for benchmarking.
-* **[pet_proj_exp](https://github.com/chudeshni/pet_proj_exp)** — Console expense tracker.
+* **[pet_proj_exp](https://github.com/chudeshni/pet_proj_exp)** — Console expense tracker with category filtering and sum calculation.
+* **[rf-vs-gb-article](https://github.com/chudeshni/rf-vs-gb-article)** — Experimental comparison of Random Forest and Gradient Boosting on tabular data (Heart Disease dataset), including metrics and visualizations.
 
 <br/>
 
