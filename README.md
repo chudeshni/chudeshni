@@ -1,4 +1,4 @@
-### **<div align="center">Hi, I'm Amir 👨‍💻 </div>**  
+### **<div align="center">Hi, I'm Amir 👨‍💻 Backend-developer </div>**  
   
 
 - ⚡️ I’m currently learning C++ and Python  
