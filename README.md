@@ -2,10 +2,11 @@
 - Backend-developer
   
 
-- ⚡️ I’m currently learning C++ and Python  
+- ⚡️ My main stack is Python. I’m also studying C++.
 
 - ⚡️ Fun fact: I study at Plekhanov University in the field of applied informatics.
-
+Telegram: @UwUjzs
+HH.ru:https://hh.ru/applicant/profile/me?hhtmFrom=my_resumes
 
 ## My Skill Set  
 
