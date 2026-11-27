@@ -5,8 +5,8 @@
 - ⚡️ My main stack is Python. I’m also studying C++.
 
 - ⚡️ Fun fact: I study at Plekhanov University in the field of applied informatics.
-Telegram: @UwUjzs
-HH.ru:https://hh.ru/applicant/profile/me?hhtmFrom=my_resumes
+- Telegram: @UwUjzs
+- HeadHunter: https://hh.ru/resume/f7b9edc0ff0e0b35b30039ed1f7a706534346d?hhtmFrom=profile
 
 ## My Skill Set  
 
