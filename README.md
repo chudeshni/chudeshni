@@ -33,7 +33,7 @@
 
 <div align="center">
   <a href="https://github.com/chudeshni/chudeshni/blob/main/certificate_page-0001.jpg" target="_blank">
-    <img src="ССЫЛКА_НА_КАРТИНКУ" alt="Яндекс Лицей — Алгоритмы: шаг за шагом" width="600" />
+    <img src="https://raw.githubusercontent.com/chudeshni/chudeshni/main/certificate_page-0001.jpg" alt="Яндекс Лицей — Алгоритмы: шаг за шагом" width="600" />
   </a>
   <p><b>Яндекс Лицей</b> — «Алгоритмы: шаг за шагом» (self-paced курс)</p>
 </div>
