@@ -32,7 +32,7 @@
 ## 📜 Certificates
 
 <div align="center">
-  <a href="ССЫЛКА_НА_СЕРТИФИКАТ" target="_blank">
+  <a href="https://github.com/chudeshni/chudeshni/blob/main/certificate_page-0001.jpg" target="_blank">
     <img src="ССЫЛКА_НА_КАРТИНКУ" alt="Яндекс Лицей — Алгоритмы: шаг за шагом" width="600" />
   </a>
   <p><b>Яндекс Лицей</b> — «Алгоритмы: шаг за шагом» (self-paced курс)</p>
