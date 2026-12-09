@@ -18,14 +18,6 @@
   <a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Git_icon.svg/1280px-Git_icon.svg.png" alt="Git" height="70" /></a>  
   <a href="https://www.postgresql.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/postgresql-original-wordmark.svg" alt="PostgreSQL" height="70" /></a>  
 </div>
-## 📜 Certificates
-
-<div align="center">
-  <a href="ССЫЛКА_НА_ВАШ_СЕРТИФИКАТ" target="_blank">
-    <img src="ССЫЛКА_НА_КАРТИНКУ_СЕРТИФИКАТА" alt="Яндекс Лицей — Алгоритмы: шаг за шагом" width="600" />
-  </a>
-  <p><b>Яндекс Лицей</b> — «Алгоритмы: шаг за шагом» (self-paced курс)</p>
-</div>
 
 <br/>
 
@@ -34,6 +26,17 @@
 * **[rest-api-benchmark](https://github.com/chudeshni/rest-api-benchmark)** — REST API on Python (FastAPI) for benchmarking.
 * **[pet_proj_exp](https://github.com/chudeshni/pet_proj_exp)** — Console expense tracker with category filtering and sum calculation.
 * **[rf-vs-gb-article](https://github.com/chudeshni/rf-vs-gb-article)** — Experimental comparison of Random Forest and Gradient Boosting on tabular data (Heart Disease dataset), including metrics and visualizations.
+
+<br/>
+
+## 📜 Certificates
+
+<div align="center">
+  <a href="ССЫЛКА_НА_СЕРТИФИКАТ" target="_blank">
+    <img src="ССЫЛКА_НА_КАРТИНКУ" alt="Яндекс Лицей — Алгоритмы: шаг за шагом" width="600" />
+  </a>
+  <p><b>Яндекс Лицей</b> — «Алгоритмы: шаг за шагом» (self-paced курс)</p>
+</div>
 
 <br/>
 
