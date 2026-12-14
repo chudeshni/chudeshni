@@ -23,6 +23,7 @@
 
 ## 🚀 Featured Projects
 
+* **[MIRROR AI](https://github.com/chudeshni/mirror-ai)** — PWA-стилист с ИИ в браузере (TensorFlow.js, SegFormer, IndexedDB). Демо: https://mirror-ai-pi.vercel.app/
 * **[rest-api-benchmark](https://github.com/chudeshni/rest-api-benchmark)** — REST API on Python (FastAPI) for benchmarking.
 * **[pet_proj_exp](https://github.com/chudeshni/pet_proj_exp)** — Console expense tracker with category filtering and sum calculation.
 * **[rf-vs-gb-article](https://github.com/chudeshni/rf-vs-gb-article)** — Experimental comparison of Random Forest and Gradient Boosting on tabular data (Heart Disease dataset), including metrics and visualizations.
